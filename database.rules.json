@@ -1,0 +1,11 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": true,
+    "messages": {
+      "$roomId": {
+        ".indexOn": ["created_at", "is_seen", "is_delivered"]
+      }
+    }
+  }
+}

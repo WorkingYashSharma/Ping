@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "510937568970",
+    "firebase_url": "https://ping-75872-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ping-75872",
+    "storage_bucket": "ping-75872.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510937568970:android:64756aa4d776d57f690633",
+        "android_client_info": {
+          "package_name": "com.network.ping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlRZRcBSRdt2lHGCqNUZbIm7mjKRBe4PU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
